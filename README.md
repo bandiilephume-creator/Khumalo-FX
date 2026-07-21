@@ -1,0 +1,2 @@
+# Khumalo-FX
+Trading Bot
